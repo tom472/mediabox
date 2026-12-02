@@ -287,7 +287,7 @@ services:
   # MAINTAINERR
   # ----------------------------------------
   maintainerr:
-    image: jorenn92/maintainerr:latest
+    image: maintainerr/maintainerr:latest
     container_name: maintainerr
     user: 1000:1000
     volumes:
